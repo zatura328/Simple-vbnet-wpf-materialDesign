@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "dgSpecHash": "0yoiNFK4mgk=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\vince\\source\\repos\\WpfAppVbNetTest\\WpfAppVbNetTest.vbproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\vince\\.nuget\\packages\\materialdesigncolors\\5.3.2\\materialdesigncolors.5.3.2.nupkg.sha512",
+    "C:\\Users\\vince\\.nuget\\packages\\materialdesignthemes\\5.3.2\\materialdesignthemes.5.3.2.nupkg.sha512",
+    "C:\\Users\\vince\\.nuget\\packages\\microsoft.xaml.behaviors.wpf\\1.1.77\\microsoft.xaml.behaviors.wpf.1.1.77.nupkg.sha512"
+  ],
+  "logs": []
+}
