@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "0yoiNFK4mgk=",
+  "dgSpecHash": "B4Vd0NkxQaA=",
   "success": true,
-  "projectFilePath": "C:\\Users\\vince\\source\\repos\\WpfAppVbNetTest\\WpfAppVbNetTest.vbproj",
+  "projectFilePath": "C:\\Users\\vince\\source\\repos\\Simple-vbnet-wpf-materialDesign\\WpfAppVbNetTest\\WpfAppVbNetTest.vbproj",
   "expectedPackageFiles": [
     "C:\\Users\\vince\\.nuget\\packages\\materialdesigncolors\\5.3.2\\materialdesigncolors.5.3.2.nupkg.sha512",
     "C:\\Users\\vince\\.nuget\\packages\\materialdesignthemes\\5.3.2\\materialdesignthemes.5.3.2.nupkg.sha512",

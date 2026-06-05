@@ -16,7 +16,7 @@ Imports System.Reflection
 <Assembly: System.Reflection.AssemblyCompanyAttribute("WpfAppVbNetTest"),  _
  Assembly: System.Reflection.AssemblyConfigurationAttribute("Debug"),  _
  Assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0"),  _
- Assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0"),  _
+ Assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+cb7e273ada4861c78ffbbc5a5f38fa70dd10775a"),  _
  Assembly: System.Reflection.AssemblyProductAttribute("WpfAppVbNetTest"),  _
  Assembly: System.Reflection.AssemblyTitleAttribute("WpfAppVbNetTest"),  _
  Assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0"),  _

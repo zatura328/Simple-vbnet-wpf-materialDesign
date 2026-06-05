@@ -24,4 +24,11 @@
     <PackageReference Include="MaterialDesignThemes" Version="5.3.2" />
   </ItemGroup>
 
+  <ItemGroup>
+    <Reference Include="VKModernUIForLegacyNet35">
+      <HintPath>..\..\VKModernUIForLegacyNet35\VKModernUIForLegacyNet35\bin\Debug\VKModernUIForLegacyNet35.dll</HintPath>
+      <Private>True</Private>
+    </Reference>
+  </ItemGroup>
+
 </Project>

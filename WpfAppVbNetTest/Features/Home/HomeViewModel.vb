@@ -4,6 +4,12 @@
 
         Private _welcome As String = "Bienvenue Samuel et Benoit !"
         Private _volume As Integer = 0
+        Public ReadOnly Property TestClickCommand As RelayCommand
+        
+        Public Sub New()
+            TestClickCommand = New RelayCommand(AddressOf OnTestClick)
+        End Sub
+
         Public Property Welcome As String
             Get
                 Return _welcome
@@ -37,13 +43,8 @@
                 OnPropertyChanged()
             End Set
         End Property
-
-        Public ReadOnly Property RefreshCommand As RelayCommand
-
-        Public Sub New()
-            RefreshCommand = New RelayCommand(Sub()
-                                                  Welcome = "Message mis à jour !"
-                                              End Sub)
+        Private Sub OnTestClick()
+            MessageBox.Show("Salut, ton bouton marche !", "Test")
         End Sub
     End Class
 End Namespace

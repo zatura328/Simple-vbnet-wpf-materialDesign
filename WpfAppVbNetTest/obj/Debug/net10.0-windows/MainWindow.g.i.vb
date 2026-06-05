@@ -60,7 +60,7 @@ Namespace WpfAppVbNetTest
                 Return
             End If
             _contentLoaded = true
-            Dim resourceLocater As System.Uri = New System.Uri("/WpfAppVbNetTest;V1.0.0.0;component/mainwindow.xaml", System.UriKind.Relative)
+            Dim resourceLocater As System.Uri = New System.Uri("/WpfAppVbNetTest;component/mainwindow.xaml", System.UriKind.Relative)
             
             #ExternalSource("..\..\..\MainWindow.xaml",1)
             System.Windows.Application.LoadComponent(Me, resourceLocater)

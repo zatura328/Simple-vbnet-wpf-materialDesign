@@ -1,46 +1,46 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\vince\\source\\repos\\WpfAppVbNetTest\\",
+  "WorkspaceRootPath": "C:\\Users\\vince\\source\\repos\\Simple-vbnet-wpf-materialDesign\\WpfAppVbNetTest\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{4D387D39-B765-43A8-B839-C171203AC956}|WpfAppVbNetTest.vbproj|c:\\users\\vince\\source\\repos\\wpfappvbnettest\\features\\home\\homeview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{4D387D39-B765-43A8-B839-C171203AC956}|WpfAppVbNetTest.vbproj|solutionrelative:features\\home\\homeview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{FE256166-2AF7-A81C-FF72-1FBF64589B22}|WpfAppVbNetTest.vbproj|c:\\users\\vince\\source\\repos\\simple-vbnet-wpf-materialdesign\\wpfappvbnettest\\features\\home\\homeview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FE256166-2AF7-A81C-FF72-1FBF64589B22}|WpfAppVbNetTest.vbproj|solutionrelative:features\\home\\homeview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4D387D39-B765-43A8-B839-C171203AC956}|WpfAppVbNetTest.vbproj|c:\\users\\vince\\source\\repos\\wpfappvbnettest\\features\\home\\homeview.xaml.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
-      "RelativeMoniker": "D:0:0:{4D387D39-B765-43A8-B839-C171203AC956}|WpfAppVbNetTest.vbproj|solutionrelative:features\\home\\homeview.xaml.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+      "AbsoluteMoniker": "D:0:0:{FE256166-2AF7-A81C-FF72-1FBF64589B22}|WpfAppVbNetTest.vbproj|c:\\users\\vince\\source\\repos\\simple-vbnet-wpf-materialdesign\\wpfappvbnettest\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FE256166-2AF7-A81C-FF72-1FBF64589B22}|WpfAppVbNetTest.vbproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4D387D39-B765-43A8-B839-C171203AC956}|WpfAppVbNetTest.vbproj|c:\\users\\vince\\source\\repos\\wpfappvbnettest\\features\\home\\homeviewmodel.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
-      "RelativeMoniker": "D:0:0:{4D387D39-B765-43A8-B839-C171203AC956}|WpfAppVbNetTest.vbproj|solutionrelative:features\\home\\homeviewmodel.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+      "AbsoluteMoniker": "D:0:0:{FE256166-2AF7-A81C-FF72-1FBF64589B22}|WpfAppVbNetTest.vbproj|c:\\users\\vince\\source\\repos\\simple-vbnet-wpf-materialdesign\\wpfappvbnettest\\features\\home\\homeview.xaml.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{FE256166-2AF7-A81C-FF72-1FBF64589B22}|WpfAppVbNetTest.vbproj|solutionrelative:features\\home\\homeview.xaml.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4D387D39-B765-43A8-B839-C171203AC956}|WpfAppVbNetTest.vbproj|c:\\users\\vince\\source\\repos\\wpfappvbnettest\\mainwindow.xaml.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
-      "RelativeMoniker": "D:0:0:{4D387D39-B765-43A8-B839-C171203AC956}|WpfAppVbNetTest.vbproj|solutionrelative:mainwindow.xaml.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+      "AbsoluteMoniker": "D:0:0:{FE256166-2AF7-A81C-FF72-1FBF64589B22}|WpfAppVbNetTest.vbproj|c:\\users\\vince\\source\\repos\\simple-vbnet-wpf-materialdesign\\wpfappvbnettest\\features\\home\\homeviewmodel.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{FE256166-2AF7-A81C-FF72-1FBF64589B22}|WpfAppVbNetTest.vbproj|solutionrelative:features\\home\\homeviewmodel.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4D387D39-B765-43A8-B839-C171203AC956}|WpfAppVbNetTest.vbproj|c:\\users\\vince\\source\\repos\\wpfappvbnettest\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{4D387D39-B765-43A8-B839-C171203AC956}|WpfAppVbNetTest.vbproj|solutionrelative:mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+      "AbsoluteMoniker": "D:0:0:{FE256166-2AF7-A81C-FF72-1FBF64589B22}|WpfAppVbNetTest.vbproj|c:\\users\\vince\\source\\repos\\simple-vbnet-wpf-materialdesign\\wpfappvbnettest\\application.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{FE256166-2AF7-A81C-FF72-1FBF64589B22}|WpfAppVbNetTest.vbproj|solutionrelative:application.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4D387D39-B765-43A8-B839-C171203AC956}|WpfAppVbNetTest.vbproj|c:\\users\\vince\\source\\repos\\wpfappvbnettest\\wpfappvbnettest.vbproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
-      "RelativeMoniker": "D:0:0:{4D387D39-B765-43A8-B839-C171203AC956}|WpfAppVbNetTest.vbproj|solutionrelative:wpfappvbnettest.vbproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{4D387D39-B765-43A8-B839-C171203AC956}|WpfAppVbNetTest.vbproj|c:\\users\\vince\\source\\repos\\wpfappvbnettest\\application.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
-      "RelativeMoniker": "D:0:0:{4D387D39-B765-43A8-B839-C171203AC956}|WpfAppVbNetTest.vbproj|solutionrelative:application.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vince\\source\\repos\\WpfAppVbNetTest\\obj\\Debug\\net10.0-windows\\Features\\Home\\HomeView.g.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\vince\\source\\repos\\Simple-vbnet-wpf-materialDesign\\WpfAppVbNetTest\\obj\\Debug\\net10.0-windows\\Features\\Home\\HomeView.g.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
       "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:obj\\Debug\\net10.0-windows\\Features\\Home\\HomeView.g.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4D387D39-B765-43A8-B839-C171203AC956}|WpfAppVbNetTest.vbproj|c:\\users\\vince\\source\\repos\\wpfappvbnettest\\core\\relaycommand.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
-      "RelativeMoniker": "D:0:0:{4D387D39-B765-43A8-B839-C171203AC956}|WpfAppVbNetTest.vbproj|solutionrelative:core\\relaycommand.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+      "AbsoluteMoniker": "D:0:0:{FE256166-2AF7-A81C-FF72-1FBF64589B22}|WpfAppVbNetTest.vbproj|c:\\users\\vince\\source\\repos\\simple-vbnet-wpf-materialdesign\\wpfappvbnettest\\mainwindow.xaml.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{FE256166-2AF7-A81C-FF72-1FBF64589B22}|WpfAppVbNetTest.vbproj|solutionrelative:mainwindow.xaml.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{4D387D39-B765-43A8-B839-C171203AC956}|WpfAppVbNetTest.vbproj|c:\\users\\vince\\source\\repos\\wpfappvbnettest\\core\\viewmodelbase.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
-      "RelativeMoniker": "D:0:0:{4D387D39-B765-43A8-B839-C171203AC956}|WpfAppVbNetTest.vbproj|solutionrelative:core\\viewmodelbase.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+      "AbsoluteMoniker": "D:0:0:{FE256166-2AF7-A81C-FF72-1FBF64589B22}|WpfAppVbNetTest.vbproj|c:\\users\\vince\\source\\repos\\simple-vbnet-wpf-materialdesign\\wpfappvbnettest\\wpfappvbnettest.vbproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FE256166-2AF7-A81C-FF72-1FBF64589B22}|WpfAppVbNetTest.vbproj|solutionrelative:wpfappvbnettest.vbproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE256166-2AF7-A81C-FF72-1FBF64589B22}|WpfAppVbNetTest.vbproj|c:\\users\\vince\\source\\repos\\simple-vbnet-wpf-materialdesign\\wpfappvbnettest\\core\\relaycommand.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{FE256166-2AF7-A81C-FF72-1FBF64589B22}|WpfAppVbNetTest.vbproj|solutionrelative:core\\relaycommand.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FE256166-2AF7-A81C-FF72-1FBF64589B22}|WpfAppVbNetTest.vbproj|c:\\users\\vince\\source\\repos\\simple-vbnet-wpf-materialdesign\\wpfappvbnettest\\core\\viewmodelbase.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}",
+      "RelativeMoniker": "D:0:0:{FE256166-2AF7-A81C-FF72-1FBF64589B22}|WpfAppVbNetTest.vbproj|solutionrelative:core\\viewmodelbase.vb||{2C015C70-C72C-11D0-88C3-00A0C9110049}"
     }
   ],
   "DocumentGroupContainers": [
@@ -50,19 +50,58 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 1,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "HomeView.xaml.vb",
+              "DocumentMoniker": "C:\\Users\\vince\\source\\repos\\Simple-vbnet-wpf-materialDesign\\WpfAppVbNetTest\\Features\\Home\\HomeView.xaml.vb",
+              "RelativeDocumentMoniker": "Features\\Home\\HomeView.xaml.vb",
+              "ToolTip": "C:\\Users\\vince\\source\\repos\\Simple-vbnet-wpf-materialDesign\\WpfAppVbNetTest\\Features\\Home\\HomeView.xaml.vb",
+              "RelativeToolTip": "Features\\Home\\HomeView.xaml.vb",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
+              "WhenOpened": "2026-06-03T16:39:08.596Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeView.xaml",
+              "DocumentMoniker": "C:\\Users\\vince\\source\\repos\\Simple-vbnet-wpf-materialDesign\\WpfAppVbNetTest\\Features\\Home\\HomeView.xaml",
+              "RelativeDocumentMoniker": "Features\\Home\\HomeView.xaml",
+              "ToolTip": "C:\\Users\\vince\\source\\repos\\Simple-vbnet-wpf-materialDesign\\WpfAppVbNetTest\\Features\\Home\\HomeView.xaml",
+              "RelativeToolTip": "Features\\Home\\HomeView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-03T16:34:17.816Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "C:\\Users\\vince\\source\\repos\\Simple-vbnet-wpf-materialDesign\\WpfAppVbNetTest\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "MainWindow.xaml",
+              "ToolTip": "C:\\Users\\vince\\source\\repos\\Simple-vbnet-wpf-materialDesign\\WpfAppVbNetTest\\MainWindow.xaml",
+              "RelativeToolTip": "MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-06-03T16:58:39.357Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Bookmark",
               "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 6,
               "Title": "MainWindow.xaml.vb",
-              "DocumentMoniker": "C:\\Users\\vince\\source\\repos\\WpfAppVbNetTest\\MainWindow.xaml.vb",
+              "DocumentMoniker": "C:\\Users\\vince\\source\\repos\\Simple-vbnet-wpf-materialDesign\\WpfAppVbNetTest\\MainWindow.xaml.vb",
               "RelativeDocumentMoniker": "MainWindow.xaml.vb",
-              "ToolTip": "C:\\Users\\vince\\source\\repos\\WpfAppVbNetTest\\MainWindow.xaml.vb",
+              "ToolTip": "C:\\Users\\vince\\source\\repos\\Simple-vbnet-wpf-materialDesign\\WpfAppVbNetTest\\MainWindow.xaml.vb",
               "RelativeToolTip": "MainWindow.xaml.vb",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAANAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
@@ -71,74 +110,37 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "MainWindow.xaml",
-              "DocumentMoniker": "C:\\Users\\vince\\source\\repos\\WpfAppVbNetTest\\MainWindow.xaml",
-              "RelativeDocumentMoniker": "MainWindow.xaml",
-              "ToolTip": "C:\\Users\\vince\\source\\repos\\WpfAppVbNetTest\\MainWindow.xaml",
-              "RelativeToolTip": "MainWindow.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-06-03T16:58:39.357Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "WpfAppVbNetTest",
-              "DocumentMoniker": "C:\\Users\\vince\\source\\repos\\WpfAppVbNetTest\\WpfAppVbNetTest.vbproj",
+              "DocumentIndex": 7,
+              "Title": "WpfAppVbNetTest.vbproj",
+              "DocumentMoniker": "C:\\Users\\vince\\source\\repos\\Simple-vbnet-wpf-materialDesign\\WpfAppVbNetTest\\WpfAppVbNetTest.vbproj",
               "RelativeDocumentMoniker": "WpfAppVbNetTest.vbproj",
-              "ToolTip": "C:\\Users\\vince\\source\\repos\\WpfAppVbNetTest\\WpfAppVbNetTest.vbproj",
+              "ToolTip": "C:\\Users\\vince\\source\\repos\\Simple-vbnet-wpf-materialDesign\\WpfAppVbNetTest\\WpfAppVbNetTest.vbproj",
               "RelativeToolTip": "WpfAppVbNetTest.vbproj",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003380|",
               "WhenOpened": "2026-06-03T16:56:17.76Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "HomeView.xaml.vb",
-              "DocumentMoniker": "C:\\Users\\vince\\source\\repos\\WpfAppVbNetTest\\Features\\Home\\HomeView.xaml.vb",
-              "RelativeDocumentMoniker": "Features\\Home\\HomeView.xaml.vb",
-              "ToolTip": "C:\\Users\\vince\\source\\repos\\WpfAppVbNetTest\\Features\\Home\\HomeView.xaml.vb",
-              "RelativeToolTip": "Features\\Home\\HomeView.xaml.vb",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAAIAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
-              "WhenOpened": "2026-06-03T16:39:08.596Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
+              "DocumentIndex": 5,
               "Title": "HomeView.g.vb",
-              "DocumentMoniker": "C:\\Users\\vince\\source\\repos\\WpfAppVbNetTest\\obj\\Debug\\net10.0-windows\\Features\\Home\\HomeView.g.vb",
+              "DocumentMoniker": "C:\\Users\\vince\\source\\repos\\Simple-vbnet-wpf-materialDesign\\WpfAppVbNetTest\\obj\\Debug\\net10.0-windows\\Features\\Home\\HomeView.g.vb",
               "RelativeDocumentMoniker": "obj\\Debug\\net10.0-windows\\Features\\Home\\HomeView.g.vb",
-              "ToolTip": "C:\\Users\\vince\\source\\repos\\WpfAppVbNetTest\\obj\\Debug\\net10.0-windows\\Features\\Home\\HomeView.g.vb",
+              "ToolTip": "C:\\Users\\vince\\source\\repos\\Simple-vbnet-wpf-materialDesign\\WpfAppVbNetTest\\obj\\Debug\\net10.0-windows\\Features\\Home\\HomeView.g.vb",
               "RelativeToolTip": "obj\\Debug\\net10.0-windows\\Features\\Home\\HomeView.g.vb",
-              "ViewState": "AgIAACgAAAAAAAAAAAAhwC4AAAAhAAAAAAAAAA==",
+              "ViewState": "AgIAACkAAAAAAAAAAAAhwC8AAAAhAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2026-06-03T16:37:29.738Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "HomeView.xaml",
-              "DocumentMoniker": "C:\\Users\\vince\\source\\repos\\WpfAppVbNetTest\\Features\\Home\\HomeView.xaml",
-              "RelativeDocumentMoniker": "Features\\Home\\HomeView.xaml",
-              "ToolTip": "C:\\Users\\vince\\source\\repos\\WpfAppVbNetTest\\Features\\Home\\HomeView.xaml",
-              "RelativeToolTip": "Features\\Home\\HomeView.xaml",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
-              "WhenOpened": "2026-06-03T16:34:17.816Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 4,
               "Title": "Application.xaml",
-              "DocumentMoniker": "C:\\Users\\vince\\source\\repos\\WpfAppVbNetTest\\Application.xaml",
+              "DocumentMoniker": "C:\\Users\\vince\\source\\repos\\Simple-vbnet-wpf-materialDesign\\WpfAppVbNetTest\\Application.xaml",
               "RelativeDocumentMoniker": "Application.xaml",
-              "ToolTip": "C:\\Users\\vince\\source\\repos\\WpfAppVbNetTest\\Application.xaml",
+              "ToolTip": "C:\\Users\\vince\\source\\repos\\Simple-vbnet-wpf-materialDesign\\WpfAppVbNetTest\\Application.xaml",
               "RelativeToolTip": "Application.xaml",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
               "WhenOpened": "2026-06-03T16:21:06.458Z",
@@ -146,13 +148,13 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "HomeViewModel.vb",
-              "DocumentMoniker": "C:\\Users\\vince\\source\\repos\\WpfAppVbNetTest\\Features\\Home\\HomeViewModel.vb",
+              "DocumentMoniker": "C:\\Users\\vince\\source\\repos\\Simple-vbnet-wpf-materialDesign\\WpfAppVbNetTest\\Features\\Home\\HomeViewModel.vb",
               "RelativeDocumentMoniker": "Features\\Home\\HomeViewModel.vb",
-              "ToolTip": "C:\\Users\\vince\\source\\repos\\WpfAppVbNetTest\\Features\\Home\\HomeViewModel.vb",
+              "ToolTip": "C:\\Users\\vince\\source\\repos\\Simple-vbnet-wpf-materialDesign\\WpfAppVbNetTest\\Features\\Home\\HomeViewModel.vb",
               "RelativeToolTip": "Features\\Home\\HomeViewModel.vb",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAQwAUAAAAmAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
               "WhenOpened": "2026-06-03T16:16:30.487Z",
               "EditorCaption": ""
@@ -161,9 +163,9 @@
               "$type": "Document",
               "DocumentIndex": 8,
               "Title": "RelayCommand.vb",
-              "DocumentMoniker": "C:\\Users\\vince\\source\\repos\\WpfAppVbNetTest\\Core\\RelayCommand.vb",
+              "DocumentMoniker": "C:\\Users\\vince\\source\\repos\\Simple-vbnet-wpf-materialDesign\\WpfAppVbNetTest\\Core\\RelayCommand.vb",
               "RelativeDocumentMoniker": "Core\\RelayCommand.vb",
-              "ToolTip": "C:\\Users\\vince\\source\\repos\\WpfAppVbNetTest\\Core\\RelayCommand.vb",
+              "ToolTip": "C:\\Users\\vince\\source\\repos\\Simple-vbnet-wpf-materialDesign\\WpfAppVbNetTest\\Core\\RelayCommand.vb",
               "RelativeToolTip": "Core\\RelayCommand.vb",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",
@@ -174,9 +176,9 @@
               "$type": "Document",
               "DocumentIndex": 9,
               "Title": "ViewModelBase.vb",
-              "DocumentMoniker": "C:\\Users\\vince\\source\\repos\\WpfAppVbNetTest\\Core\\ViewModelBase.vb",
+              "DocumentMoniker": "C:\\Users\\vince\\source\\repos\\Simple-vbnet-wpf-materialDesign\\WpfAppVbNetTest\\Core\\ViewModelBase.vb",
               "RelativeDocumentMoniker": "Core\\ViewModelBase.vb",
-              "ToolTip": "C:\\Users\\vince\\source\\repos\\WpfAppVbNetTest\\Core\\ViewModelBase.vb",
+              "ToolTip": "C:\\Users\\vince\\source\\repos\\Simple-vbnet-wpf-materialDesign\\WpfAppVbNetTest\\Core\\ViewModelBase.vb",
               "RelativeToolTip": "Core\\ViewModelBase.vb",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003361|",

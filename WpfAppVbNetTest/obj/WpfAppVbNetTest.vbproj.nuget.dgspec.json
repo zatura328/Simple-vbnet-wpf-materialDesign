@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\vince\\source\\repos\\WpfAppVbNetTest\\WpfAppVbNetTest.vbproj": {}
+    "C:\\Users\\vince\\source\\repos\\Simple-vbnet-wpf-materialDesign\\WpfAppVbNetTest\\WpfAppVbNetTest.vbproj": {}
   },
   "projects": {
-    "C:\\Users\\vince\\source\\repos\\WpfAppVbNetTest\\WpfAppVbNetTest.vbproj": {
+    "C:\\Users\\vince\\source\\repos\\Simple-vbnet-wpf-materialDesign\\WpfAppVbNetTest\\WpfAppVbNetTest.vbproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\vince\\source\\repos\\WpfAppVbNetTest\\WpfAppVbNetTest.vbproj",
+        "projectUniqueName": "C:\\Users\\vince\\source\\repos\\Simple-vbnet-wpf-materialDesign\\WpfAppVbNetTest\\WpfAppVbNetTest.vbproj",
         "projectName": "WpfAppVbNetTest",
-        "projectPath": "C:\\Users\\vince\\source\\repos\\WpfAppVbNetTest\\WpfAppVbNetTest.vbproj",
+        "projectPath": "C:\\Users\\vince\\source\\repos\\Simple-vbnet-wpf-materialDesign\\WpfAppVbNetTest\\WpfAppVbNetTest.vbproj",
         "packagesPath": "C:\\Users\\vince\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\vince\\source\\repos\\WpfAppVbNetTest\\obj\\",
+        "outputPath": "C:\\Users\\vince\\source\\repos\\Simple-vbnet-wpf-materialDesign\\WpfAppVbNetTest\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
